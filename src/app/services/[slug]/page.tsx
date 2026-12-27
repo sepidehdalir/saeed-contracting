@@ -73,11 +73,14 @@ export default async function ServicePage({
               <Link className="text-link" href="/contact">
                 Contact Saeed Contracting
               </Link>
-              . You can also use our{" "}
-              <Link className="text-link" href="/projects">
-                project-story templates
+              . Use our{" "}
+              <Link
+                className="text-link"
+                href="/guides/home-repair-quote-north-vancouver"
+              >
+                North Vancouver home repair quote guide
               </Link>{" "}
-              to organize the details of future work.
+              to prepare a useful work list and photographs.
             </p>
             <div className="related">
               <h3>Related services</h3>
