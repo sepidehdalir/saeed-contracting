@@ -13,6 +13,7 @@ const pages = [
   "/request-a-quote",
   "/privacy",
   "/projects",
+  "/guides/home-repair-quote-north-vancouver",
   ...projectTemplates.map((t) => `/projects/templates/${t.slug}`),
 ];
 const titles = new Set<string>();
@@ -179,7 +180,10 @@ test("sitemap, robots, 404, disabled services and delivery fallback", async ({
   const map = await request.get("/sitemap.xml");
   expect(map.status()).toBe(200);
   const xml = await map.text();
-  expect((xml.match(/<loc>/g) || []).length).toBe(16);
+  expect((xml.match(/<loc>/g) || []).length).toBe(17);
+  expect(xml).toContain(
+    "https://saeedcontracting.ca/guides/home-repair-quote-north-vancouver",
+  );
   expect(xml).not.toContain("electrical");
   const robots = await request.get("/robots.txt");
   expect(await robots.text()).toContain(

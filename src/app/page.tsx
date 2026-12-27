@@ -40,10 +40,9 @@ export default function Home() {
               Care in every <em>detail.</em>
             </h1>
             <p className="lead">
-              Home repairs & property services in North Vancouver.
-              <br />
-              Repairs, maintenance and installations for the spaces you live and
-              work in.
+              General contracting, home repairs and property maintenance in
+              North Vancouver. From one small repair to a list of jobs, tell us
+              what needs attention.
             </p>
             <div className="hero-actions">
               <Link href="/request-a-quote" className="button button-light">
@@ -225,15 +224,18 @@ export default function Home() {
       </section>
       <section className="section area-section">
         <div className="container prose">
-          <p className="eyebrow">PROJECTS</p>
-          <h2>A clear record of the work.</h2>
+          <p className="eyebrow">PLAN YOUR REPAIR</p>
+          <h2>Get a clearer home repair quote.</h2>
           <p>
-            Our project-story library starts with six reusable templates. They
-            show what to document about scope, materials and outcomes; they are
-            not completed projects or customer testimonials.
+            Have a list of repairs in North Vancouver? Learn what affects the
+            cost, which photos to prepare and how to plan a visit, then request
+            a quote for your own property.
           </p>
-          <Link className="text-link" href="/projects">
-            Explore project-story templates <Arrow />
+          <Link
+            className="text-link"
+            href="/guides/home-repair-quote-north-vancouver"
+          >
+            Read our home repair quote guide <Arrow />
           </Link>
         </div>
       </section>
