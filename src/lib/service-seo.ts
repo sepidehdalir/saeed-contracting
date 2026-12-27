@@ -15,6 +15,14 @@ export const serviceSeo: Record<string, ServiceSeo> = {
         text: "For a homeowner, the priority might be a door that catches on the frame or damaged trim in a busy hallway. For a strata representative, it may be several small common-area items that need approval together. A small business may need repairs planned around customer access. Separate the essential fixes from cosmetic improvements so the agreed visit addresses the right items first.",
       },
       {
+        heading: "Sticking interior doors and loose hardware",
+        text: "Tell us whether the door rubs at the top, catches on the floor, swings out of position or closes but will not latch. Include whether the issue began suddenly or developed over time. An isolated hinge or latch adjustment may be straightforward; repeated movement, a damaged frame or a door that affects fire separation may need a different assessment. For cabinet doors, show the hinge and its fixing points before ordering replacement parts.",
+      },
+      {
+        heading: "Small drywall patches and damaged trim",
+        text: "Describe whether the damage is a small dent, a hole left by a fitting or a longer damaged edge. Note the approximate dimensions, whether the surface is smooth or textured and whether matching paint is available. Patching, sanding, priming and repainting are distinct parts of the scope. Water stains, recurring cracks, soft drywall or suspected hazardous materials need further assessment before cosmetic repair. We will confirm what can be handled as a small repair.",
+      },
+      {
         heading: "What affects the repair scope?",
         text: "The number of items is only part of the job. Matching existing hardware, finding a sound fixing point and preparing a damaged surface can affect the approach. Include the age or model of fittings when known, whether a previous repair has failed, and whether the problem changes with use. A photograph supports an initial discussion; it cannot establish the condition behind a wall.",
       },
