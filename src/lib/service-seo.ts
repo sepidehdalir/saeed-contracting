@@ -163,7 +163,7 @@ export const serviceSeo: Record<string, ServiceSeo> = {
   "property-maintenance": {
     title: "Property Maintenance in North Vancouver",
     description:
-      "Property maintenance in North Vancouver for strata, rentals and small businesses. Coordinate repairs, touch-ups and access in one approved work list.",
+      "Property maintenance in North Vancouver for rental turnover repairs, strata and small businesses. Plan touch-ups, minor repairs and an approved work list.",
     sections: [
       {
         heading: "Turn a maintenance list into an approved scope",
@@ -173,11 +173,27 @@ export const serviceSeo: Record<string, ServiceSeo> = {
         heading: "Plan rental turnover and business access",
         text: "For a rental turnover, share the access window, repair priorities and surfaces that need touch-ups. For a small business, flag opening hours, customer access and work areas that cannot be interrupted. Photographs, product details and a contact on site help the scope discussion. Repeat visits can be discussed, but frequency, availability and reporting arrangements need agreement for the specific property.",
       },
+      {
+        heading: "Rental turnover repair checklist: start room by room",
+        text: "Before a new tenant moves in, walk the unit when you have authorized access. At the entry and in bedrooms, note sticking doors, damaged trim, loose handles and small wall damage. In living areas, list wall patches, scuffed paint and damaged baseboards. In kitchens and bathrooms, note loose cabinet hardware and visible damage to finishes; flag active leaks, persistent dampness or other conditions that need assessment rather than covering them up. Record the room, the specific item, its condition and a clear photo. Keep personal items, tenant information and access codes out of quote attachments.",
+      },
+      {
+        heading: "Schedule repairs before the final touch-ups",
+        text: "Group the list into items that need assessment, repairs that can be scoped now and finish touch-ups. For example, discuss damaged trim or door adjustments before the final paint work, and allow time for surface preparation and drying. Include the intended handover date, any building work-hour restrictions and the person authorized to approve changes. This order helps avoid repainting an area that still needs repair. Use the BC Residential Tenancy Branch condition inspection report separately as applicable; a contractor's repair list does not replace it or decide who is responsible for damage.",
+      },
+      {
+        heading: "Put the repair list into your quote request",
+        text: "Choose Property Maintenance in the quote form and describe the unit or common-area location, task list, priorities, photos, access window and proposed completion date. If the work includes small drywall patches, doors, trim or interior paint touch-ups, itemize those rather than requesting a generic turnover package. We can review which tasks fit the agreed scope and which need a separate assessment. The repair list is useful even when the final scope or schedule has not yet been confirmed.",
+      },
     ],
     faqs: [
       [
         "What information should a strata council send with a maintenance request?",
         "Send an approved task list, photos, the authorized contact and the property’s access and working-hour rules. Identify common versus private areas and any documentation requirements before scheduling.",
+      ],
+      [
+        "Can I request several minor rental turnover repairs together?",
+        "Yes. Send a room-by-room list of repair and finish items, photos, access details and the handover date. We will review the scope and discuss which items can be coordinated before confirming availability and a quote.",
       ],
     ],
   },
