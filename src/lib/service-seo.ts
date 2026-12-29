@@ -121,7 +121,7 @@ export const serviceSeo: Record<string, ServiceSeo> = {
   "deck-fence-repairs": {
     title: "Deck & Fence Repair in North Vancouver",
     description:
-      "Deck and fence repair in North Vancouver: damaged boards, small fence sections, gate alignment and hardware. Discuss condition, access and repair scope.",
+      "Deck and fence repair in North Vancouver for damaged boards, leaning fence sections and sticking gates. Learn what to report after wet weather.",
     sections: [
       {
         heading: "Deck repairs: look beyond the top surface",
@@ -131,11 +131,27 @@ export const serviceSeo: Record<string, ServiceSeo> = {
         heading: "Fence and gate repairs: identify the source of movement",
         text: "For a gate that drags or a loose fence section, photograph the hinges, latch, posts and surrounding ground where visible. Fixing a latch alone may not resolve movement elsewhere. Tell us whether the boundary is shared and who can authorize the work. For strata properties, confirm responsibility for the fence or deck before scheduling; weather and material condition also affect suitable repair timing.",
       },
+      {
+        heading: "After heavy rain: what to note from a safe location",
+        text: "North Vancouver's wet weather can reveal changes that are less obvious on a dry day. Once conditions are safe, note when you first noticed the problem, whether it appears only after rain and whether water collects near the affected board, gate or fence post. Take a wider photo showing where the damage sits and a closer photo only if you can reach the area safely. A ground-level view is enough to start; do not climb, enter unstable ground or move heavy objects for a photograph. A dark patch or standing water alone does not establish rot or its cause.",
+      },
+      {
+        heading: "Decide what needs an assessment before repair",
+        text: "A damaged surface board or gate latch may be a manageable repair, but visible sagging, a displaced support, unexpected separation or a railing that moves are reasons to keep people away from the affected structure and arrange a qualified assessment. Do not walk on a suspect deck or lean on the railing to check it. For a leaning fence section near a path, keep people clear of the area. For shared or strata property, notify the authorized property representative before arranging work. We review the reported condition and distinguish minor repairs from work needing separate specialist assessment.",
+      },
+      {
+        heading: "Make a wet-weather repair request useful",
+        text: "Choose Deck & Fence Repairs on the quote form. Include the city, whether the deck is at ground level or elevated, the affected section, material if known, recent changes, a safe-access route and photos taken from safe locations. Note any shared boundary, restrictions and preferred timing. Rain, surface condition and material requirements may affect when a specific task can be carried out; we will discuss the proposed scope and suitable timing before scheduling.",
+      },
     ],
     faqs: [
       [
         "Do you offer complete deck rebuilds or new fence installations?",
         "This page covers clearly scoped repairs to existing decks, fences and gates. Send the condition and extent of the problem so we can confirm whether a repair is appropriate; a larger replacement or structural project needs a separate assessment.",
+      ],
+      [
+        "Can I request a deck or fence repair during the rainy season?",
+        "Yes, you can send a request with a description, photos from a safe position and the timing you have in mind. Whether a particular repair can proceed depends on the conditions, material and scope; we will discuss suitable timing rather than promise work in every weather condition.",
       ],
     ],
   },
