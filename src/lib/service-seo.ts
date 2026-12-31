@@ -79,7 +79,7 @@ export const serviceSeo: Record<string, ServiceSeo> = {
   "tv-mounting-installations": {
     title: "TV Mounting in North Vancouver",
     description:
-      "TV mounting in North Vancouver with wall and bracket checks, viewing-height planning and surface cable organization. Request a mounting quote.",
+      "TV mounting in North Vancouver for homes and condos. Plan bracket fit, wall permissions and furniture layout before requesting an installation quote.",
     sections: [
       {
         heading: "Plan the screen position before drilling",
@@ -89,11 +89,27 @@ export const serviceSeo: Record<string, ServiceSeo> = {
         heading: "Permission and cable planning matter",
         text: "In a North Vancouver condo or strata building, check drilling rules and permissions before arranging work. A small workplace may also need the screen positioned around desks or customer seating. Our current scope includes surface cable organization, not changes to power outlets or concealed power wiring. Identify the existing outlet and equipment locations so a realistic mounting plan can be discussed.",
       },
+      {
+        heading: "Condo move-in installation checklist: plan the whole wall",
+        text: "Before the TV, console and shelving arrive, make a simple sketch of the intended arrangement. Mark the widths of the furniture, open door and drawer space, nearby windows, existing outlet positions and the clear walking route. Include a photo of the empty wall where possible. If the console is not yet assembled, share its product dimensions instead of guessing the final height. This helps the installer plan the TV position around the furniture rather than discover a conflict after mounting.",
+      },
+      {
+        heading: "Make mounting and furniture anchoring part of the same plan",
+        text: "List each item that needs wall fixing separately from the items that only need assembly. Keep the manufacturer instructions, TV bracket details, anti-tip hardware and product labels available. Young children can pull or climb on unsecured furniture, so treat the required anti-tip work as part of completing the installation, not an optional finishing task. Health Canada's furniture and television tip-over guidance recommends securing furniture and TVs appropriately. If the wall, hardware or permission is unsuitable, resolve that issue before using the affected item.",
+      },
+      {
+        heading: "Check what is ready before booking a combined visit",
+        text: "Confirm that the building permits the intended fixings and when noisy work is allowed; if you rent, also confirm the owner's permission where needed. Tell us which products have arrived, which still need delivery, and whether installation areas will be clear when we visit. In the quote form, select TV Mounting & Installations and include any furniture assembly or minor wall repair on the same list. We will review the scope, suitability and timing, and confirm whether the tasks can be coordinated or need separate visits.",
+      },
     ],
     faqs: [
       [
         "Can you mount a TV in a condo or on a concrete wall?",
         "Suitability depends on the wall, TV and bracket, fixing requirements and building permissions. Share those details before booking. A site assessment may be needed, and some locations may not be suitable.",
+      ],
+      [
+        "Can I request furniture assembly and TV mounting together when moving in?",
+        "Yes. Include the item list, TV and bracket models, furniture dimensions, delivery dates and building permissions. We will review each task and confirm whether the approved installations can be grouped into one visit; readiness and suitable fixings matter more than a fixed appointment promise.",
       ],
     ],
   },
