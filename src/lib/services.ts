@@ -16,7 +16,7 @@ const catalogue: Service[] = [
   {
     slug: "general-repairs",
     name: "General Repairs",
-    short: "Thoughtful fixes for the things that need attention.",
+    short: "Sticking doors, loose cabinet hardware, drywall patches and trim.",
     intro:
       "Practical home repairs in North Vancouver, with careful attention to the small details that make a space work better.",
     heading: "Get the everyday problems sorted.",
@@ -32,7 +32,7 @@ const catalogue: Service[] = [
       "Shelving adjustments and minor fixture repairs",
     ],
     prepare:
-      "A close-up photo and a wider view help us see both the damage and the surrounding surface. Include any replacement parts you already have.",
+      "List each repair, its room, quantity and priority. Email a close-up and a wider photo of the affected area. Mention any replacement parts you already have.",
     local:
       "From a condo in Lower Lonsdale to a family home in Lynn Valley, repair planning starts with the property, access and finish you want to retain.",
     faqs: [
@@ -45,13 +45,13 @@ const catalogue: Service[] = [
         "Please check with us before purchasing parts. Measurements, fit and the condition of the existing surface can affect the choice.",
       ],
     ],
-    related: ["home-maintenance", "painting-finishing"],
+    related: ["home-maintenance", "painting-finishing", "property-maintenance"],
     published: true,
   },
   {
     slug: "home-maintenance",
     name: "Home Maintenance",
-    short: "Keep your home working well, season after season.",
+    short: "Weatherstripping, caulking touch-ups and seasonal upkeep.",
     intro:
       "Home maintenance for North Vancouver homeowners who want a practical plan for everyday upkeep and seasonal jobs.",
     heading: "A little attention goes a long way.",
@@ -67,7 +67,7 @@ const catalogue: Service[] = [
       "Move-in and pre-listing maintenance tasks",
     ],
     prepare:
-      "Make a room-by-room list, note any recurring issues and tell us about access restrictions. Photos are useful for worn seals, gaps and damaged finishes.",
+      "List the upkeep tasks, affected rooms, quantities and preferred timing. Note recurring issues or access limits. Email photos of worn seals, gaps or damaged finishes.",
     local:
       "North Shore homes face wet seasons and changing outdoor conditions. We plan suitable exterior tasks around weather and surface condition rather than rushing a finish.",
     faqs: [
@@ -80,13 +80,13 @@ const catalogue: Service[] = [
         "No. Maintenance visits address the agreed work list. They do not replace a professional home inspection or specialist assessment.",
       ],
     ],
-    related: ["general-repairs", "yard-exterior-work"],
+    related: ["general-repairs", "yard-exterior-work", "property-maintenance"],
     published: true,
   },
   {
     slug: "furniture-assembly",
     name: "Furniture Assembly",
-    short: "From flat-pack boxes to a room ready to use.",
+    short: "Flat-pack beds, desks, dressers, shelves and storage.",
     intro:
       "Furniture assembly in North Vancouver and Greater Vancouver for homes, offices and rental properties.",
     heading: "Put it together. Settle in.",
@@ -121,7 +121,7 @@ const catalogue: Service[] = [
   {
     slug: "tv-mounting-installations",
     name: "TV Mounting & Installations",
-    short: "Secure placement. Clean lines. A considered finish.",
+    short: "TV brackets, shelves, mirrors and surface cable organization.",
     intro:
       "TV mounting, shelves and wall-mounted accessories for North Vancouver homes and workplaces.",
     heading: "The right position makes the difference.",
@@ -156,7 +156,7 @@ const catalogue: Service[] = [
   {
     slug: "painting-finishing",
     name: "Painting & Finishing",
-    short: "Careful preparation. Crisp edges. A fresh finish.",
+    short: "Room refreshes, interior painting, doors and trim touch-ups.",
     intro:
       "Painting and finishing for rooms, trim and smaller refresh projects across North Vancouver and Greater Vancouver.",
     heading: "Good finishes begin beneath the surface.",
@@ -191,7 +191,7 @@ const catalogue: Service[] = [
   {
     slug: "deck-fence-repairs",
     name: "Deck & Fence Repairs",
-    short: "Practical repairs for the spaces outside your door.",
+    short: "Damaged deck boards, fence panels, gates and latches.",
     intro:
       "Deck and fence repair enquiries for North Vancouver and Greater Vancouver, from worn boards to gates that no longer close properly.",
     heading: "Give outdoor details the attention they need.",
@@ -226,7 +226,7 @@ const catalogue: Service[] = [
   {
     slug: "yard-exterior-work",
     name: "Yard & Exterior Work",
-    short: "A tidier exterior, ready for everyday living.",
+    short: "Seasonal yard tidying, debris collection and outdoor assembly.",
     intro:
       "Manageable yard and exterior jobs for homes and properties in North Vancouver and the surrounding communities.",
     heading: "Make the outside easier to enjoy.",
@@ -261,7 +261,7 @@ const catalogue: Service[] = [
   {
     slug: "property-maintenance",
     name: "Property Maintenance",
-    short: "Practical support for the properties you look after.",
+    short: "Rental turnover, strata and small commercial repair lists.",
     intro:
       "Property maintenance for homeowners, strata councils, landlords and businesses in North Vancouver and Greater Vancouver.",
     heading: "One clear list. A coordinated visit.",
@@ -277,7 +277,7 @@ const catalogue: Service[] = [
       "Coordinated visits for multiple agreed tasks",
     ],
     prepare:
-      "Send the work list, property type and authorised contact. Note tenant access, elevator bookings, permitted working hours and any documentation needed before work begins.",
+      "List the work by room or common area, property type and any deadline. Identify who can approve the scope, and note access hours, elevator bookings or required documentation.",
     local:
       "Shared buildings across Greater Vancouver have different access and approval processes. We plan around your strata or property-management requirements rather than assuming access.",
     faqs: [
