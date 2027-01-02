@@ -154,7 +154,8 @@ export function QuoteForm({
         <p style={{ marginTop: 16 }}>
           We’ll review your project and respond as soon as practical. A
           confirmation email is on its way. This is an enquiry, not a confirmed
-          booking.
+          booking. If you have photos to share, email them to
+          info@saeedcontracting.ca with the name and neighbourhood in your request.
         </p>
         <p>
           If you need to check on your request, call{" "}
@@ -171,7 +172,8 @@ export function QuoteForm({
         {direct
           ? "Send the details below to request a quote."
           : "Complete the form to prepare an email to Saeed Contracting. You’ll review and send it in your email app."}{" "}
-        All fields are required.
+        All fields are required. Choose Not sure / multiple services if your
+        list spans several services.
       </p>
       <form
         className="quote-form"
@@ -279,11 +281,12 @@ export function QuoteForm({
             minLength={20}
             maxLength={1200}
             aria-describedby="description-help"
-            placeholder="What needs doing? Include approximate dimensions, materials and access details."
+            placeholder="e.g. One sticking bedroom door and two loose cabinet hinges. Include sizes and access details."
           />
           <small id="description-help">
-            20–1,200 characters. You can attach photos when emailing us. Please
-            leave out access codes and sensitive information.
+            20–1,200 characters. Photos are optional and are not uploaded here.
+            Email them to info@saeedcontracting.ca with the name and neighbourhood
+            in your request. Leave out access codes and sensitive information.
           </small>
         </div>
         <div className="honeypot" aria-hidden="true">

@@ -68,7 +68,7 @@ export const homeFaqs = [
   ],
   [
     "How do I get a quote?",
-    "Tell us what needs doing, where the property is and your preferred timing. Photos can help us understand the work. We will review the details and discuss whether a site visit is needed before confirming the scope and price.",
+    "Start with the Request a quote form. Choose the service, tell us where the property is and list the work and preferred timing. Photos are optional; email them to info@saeedcontracting.ca with the name and neighbourhood in your request. We will review the details and discuss whether a site visit is needed before confirming scope and price.",
   ],
   [
     "Which areas do you serve?",
@@ -76,6 +76,6 @@ export const homeFaqs = [
   ],
   [
     "Can I combine several small jobs?",
-    "Yes. Include your full list when requesting a quote so we can plan materials, access and time together. The agreed scope will identify which items are included.",
+    "Yes. Choose Not sure / multiple services in the quote form if your list covers different services. Include every task and its priority, even if some are optional. We will review whether the items can be grouped and confirm what is included before scheduling.",
   ],
 ] as const;
